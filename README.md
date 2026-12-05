@@ -7,6 +7,12 @@ ShopLedger is a small Node.js and Express point-of-sale app for a retail and who
 - Node.js 22 or newer
 - npm
 
+## Project download
+
+<!-- Replace the placeholder below with your Google Drive share link. -->
+
+[Download the ShopLedger project ZIP from Google Drive]([PASTE_YOUR_GOOGLE_DRIVE_LINK_HERE](https://drive.google.com/drive/folders/1qWJ98nHFy-2PALz0qW5dpxneG0gUg_-i?usp=sharing))
+
 ## Run locally
 
 From the directory containing `server.js`:
