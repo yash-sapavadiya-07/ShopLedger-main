@@ -11,7 +11,9 @@ ShopLedger is a small Node.js and Express point-of-sale app for a retail and who
 
 <!-- Replace the placeholder below with your Google Drive share link. -->
 
-[Download the ShopLedger project ZIP from Google Drive]([PASTE_YOUR_GOOGLE_DRIVE_LINK_HERE](https://drive.google.com/drive/folders/1qWJ98nHFy-2PALz0qW5dpxneG0gUg_-i?usp=sharing))
+[![DOWNLOAD PROJECT ZIP FROM GOOGLE DRIVE](https://img.shields.io/badge/DOWNLOAD-PROJECT%20ZIP%20%E2%86%92%20GOOGLE%20DRIVE-1A73E8?style=for-the-badge&logo=googledrive&logoColor=white)](PASTE_YOUR_GOOGLE_DRIVE_LINK_HERE)
+
+**Download the ShopLedger project ZIP:** [Open the Google Drive download](PASTE_YOUR_GOOGLE_DRIVE_LINK_HERE)
 
 ## Run locally
 
